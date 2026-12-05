@@ -1,0 +1,104 @@
+/* ===== Variasi tema stationery (dipakai lewat data-theme atau ?theme=...) ===== */
+
+/* 1. Coquette Gingham: meja kotak-kotak lembut, kertas grid, catatan pita pink */
+body[data-theme="coquette"] {
+  --ivory: #FFF7F8;
+  --milk: #FADCE4;
+  --dusty: #E49AB0;
+  --cherry: #B4516E;
+  --butter: #FCE8EF;
+  background-color: #FFF6F8;
+  background-image:
+    linear-gradient(90deg, rgba(248, 220, 227, 0.36) 50%, transparent 50%),
+    linear-gradient(rgba(248, 220, 227, 0.36) 50%, transparent 50%);
+  background-size: 36px 36px;
+}
+body[data-theme="coquette"] .letter-sheet {
+  border: 2px solid rgba(228, 154, 176, 0.45);
+  outline: 4px solid var(--paper);
+  background-image:
+    linear-gradient(to right, rgba(230, 165, 181, 0.2) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(230, 165, 181, 0.2) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: 0 0;
+}
+body[data-theme="coquette"] .sticky-note {
+  background: #FCE8EF;
+  border-color: rgba(180, 81, 110, 0.2);
+  transform: rotate(1.2deg);
+}
+body[data-theme="coquette"] .tape-mini {
+  background: rgba(248, 237, 196, 0.9);
+}
+
+/* 2. Matcha Café: meja oat hangat, kertas bullet-journal titik, catatan kraft */
+body[data-theme="matcha"] {
+  --ivory: #F8F5EE;
+  --paper: #FFFCF6;
+  --milk: #E3ECD8;
+  --dusty: #9BB482;
+  --cherry: #6C8654;
+  --lilac: #EADBC8;
+  --butter: #EFE3CE;
+  --ink: #4A443B;
+  --ink-soft: #7E7568;
+  background-color: var(--ivory);
+  background-image: radial-gradient(rgba(126, 117, 104, 0.16) 1.2px, transparent 1.2px);
+  background-size: 20px 20px;
+}
+body[data-theme="matcha"] .letter-sheet {
+  background-image: radial-gradient(rgba(155, 180, 130, 0.35) 1.2px, transparent 1.2px);
+  background-size: 20px 20px;
+  background-position: 10px 10px;
+}
+body[data-theme="matcha"] .env-back { background: #DCE7CE; }
+body[data-theme="matcha"] .env-front {
+  background:
+    linear-gradient(148deg, transparent 49.5%, rgba(74, 68, 59, 0.12) 49.8%, #EBF2E2 50.5%) left / 50% 100% no-repeat,
+    linear-gradient(212deg, transparent 49.5%, rgba(74, 68, 59, 0.12) 49.8%, #EBF2E2 50.5%) right / 50% 100% no-repeat;
+  background-color: #F4F7EE;
+}
+body[data-theme="matcha"] .sticky-note {
+  background: #EFE3CE;
+  transform: rotate(-1.8deg);
+}
+body[data-theme="matcha"] .washi-right {
+  background: repeating-linear-gradient(45deg, #E3ECD8, #E3ECD8 6px, #F2F6EC 6px, #F2F6EC 12px);
+}
+
+/* 3. Soft Lilac Scrapbook: meja lilac lembut, kertas kotak kecil, catatan lavender */
+body[data-theme="lavender"] {
+  --ivory: #F8F5FC;
+  --paper: #FFFDFB;
+  --milk: #E8DFF5;
+  --dusty: #B8A3DC;
+  --cherry: #7E63AD;
+  --lilac: #DCD2EB;
+  --butter: #F6F0D8;
+  --ink: #4A3F5C;
+  --ink-soft: #7E7196;
+  background-color: var(--ivory);
+  background-image: radial-gradient(rgba(126, 99, 173, 0.16) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+body[data-theme="lavender"] .letter-sheet {
+  background-image:
+    linear-gradient(to right, rgba(184, 163, 220, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(184, 163, 220, 0.22) 1px, transparent 1px);
+  background-size: 22px 22px;
+  background-position: 0 0;
+}
+body[data-theme="lavender"] .env-back { background: #DFD4F0; }
+body[data-theme="lavender"] .env-front {
+  background:
+    linear-gradient(148deg, transparent 49.5%, rgba(74, 63, 92, 0.12) 49.8%, #EDE5F8 50.5%) left / 50% 100% no-repeat,
+    linear-gradient(212deg, transparent 49.5%, rgba(74, 63, 92, 0.12) 49.8%, #EDE5F8 50.5%) right / 50% 100% no-repeat;
+  background-color: #F5F0FC;
+}
+body[data-theme="lavender"] .sticky-note {
+  background: #EDE5F8;
+  transform: rotate(1.4deg);
+}
+body[data-theme="lavender"] .tape-mini {
+  background: rgba(246, 240, 216, 0.9);
+}
