@@ -12,7 +12,7 @@ const CONTENT = {
 
   // Kalimat acak untuk tombol "Boost"
   boosts: [
-    "Kamu pasti bisa, Nay.",
+    "U can do it!!",
     "Deg-degan itu wajar.",
     "Pelan-pelan aja.",
     "Yang diuji penelitianmu, bukan dirimu.",
