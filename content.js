@@ -3,46 +3,54 @@ const CONTENT = {
   name: "Nayaa",
   from: "Naufal",
 
-  // Pesan utama (singkat, muncul dengan efek mengetik)
+  // Pesan utama (muncul dengan efek mengetik)
   message: [
-    "Hallloow Araya. Kamu sudah kerja keras sampai di titik ini.",
-    "Kalau deg-degan, tarik napas. Kamu yang paling paham penelitianmu.",
-    "Semangat! Kucing-kucing ikut ngedoain. 🐱"
+    "Hallloow Arayaaa! 👋🏻",
+    "Cuma mau mampir sebentar buat nyemangatin kamu hehe.",
+    "Semangat belajarnya yaaa, jangan lupa istirahat juga kalo udah capek.",
+    "Semangat juga buat sidangnya nanti! Semoga dilancarin semuanya dan dikasih kemudahan pas jawab pertanyaan.",
+    "Semoga semua usaha kamu selama ini terbayar dengan hasil yang memuaskan.",
+    "Good luck"
   ],
 
-  // Kalimat acak untuk tombol "Boost"
+  // Kalimat acak untuk tombol Boost
   boosts: [
-    "U can do it!!",
-    "Deg-degan itu wajar.",
-    "Pelan-pelan aja.",
-    "Yang diuji penelitianmu, bukan dirimu.",
-    "Lupa satu kata? Lanjut aja.",
-    "Habis ini makan enak. 🍰",
-    "Meong! Artinya: kamu hebat. 😸",
-    "Bagian tersulit sudah lewat.",
-    "Senyum dikit, biar tenang.",
-    "Tarik napas... hembuskan. 🌬️",
-    "Aku selalu dukung kamu.",
-    "Kamu lebih siap dari dugaanmu."
+    "NAYAAA BISAAAAA!!!",
+    "Semangat belajarnyaaa!",
+    "Pelan-pelan aja, satu-satu yaaa.",
+    "Kalo capek istirahat dulu, belajarnya nanti lanjut lagi.",
+    "Jangan lupa makan sama minum tauuu.",
+    "Gapapa deg-degan.",
+    "Aku yakin kamu bisa lewatin ini.",
+    "Kata si oren kamu pasti bisa, tumben dia bener.",
+    "Jangan begadang terus yaaa.",
+    "Semoga yang dipelajarin keluar semua pas sidang.",
+    "Abis sidang wajib makan enak sih ini.",
+    "Pencet terus juga gapapa, aku ga bakal capek nyemangatin kamu.",
+    "Semoga hasilnya sesuai sama yang kamu harapin yaaa.",
+    "Ditunggu kabar baiknya"
   ],
 
   // Balasan acak saat kucing dielus
   meows: [
-    "meong~",
-    "purr~ 💜",
-    "nyaa~ ✨",
-    "semangat!",
-    "miao~ 🐾"
+    "meooowww~",
+    "purrrrr~ 💜",
+    "elus lagi donggg",
+    "semangat kak nayaaa!",
+    "aku ikut doain yaaa 🐾",
+    "nyaaa~ ✨",
+    "aku dikasih makan ga nih?",
+    "satu elusan lagi plisss",
+    "meong meong, artinya kamu bisa!"
   ],
 
   // Checklist
   checklist: [
-    "Tarik napas",
-    "Minum dulu",
-    "Senyum",
-    "Kamu paling paham"
+    "Tarik napas duluuu",
+    "Minum air putih",
+    "Senyum yang manisss"
   ],
 
   // Muncul setelah semua checklist tercentang
-  finale: "Siap! Tunjukin hasil kerja kerasmu. Aku bangga. 🎉"
+  finale: "SEMANGAATTT NAYAAA!!"
 };
