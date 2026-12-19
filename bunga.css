@@ -61,7 +61,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .gift.ready #charm, #glint { animation: none; }
-  .gift.ready #letter { transition: none; }
 }
 .gift button:focus-visible { outline: 1px dashed #c87a88; outline-offset: -2px; }
 #bouquet {

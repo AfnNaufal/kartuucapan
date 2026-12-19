@@ -181,7 +181,6 @@ function createBouquet(screen, onOpen) {
 
   const gift = screen.querySelector(".gift");
   const letter = screen.querySelector("#letter");
-  const motion = matchMedia("(prefers-reduced-motion: reduce)");
   let elapsed = 0, lastTime = null, nextFrame = 0;
   let active = false, frameId = null;
 
@@ -189,9 +188,9 @@ function createBouquet(screen, onOpen) {
     const progress = Math.min(1, elapsed / BLOOM_TIME);
     ctx.fillStyle = "#000";
     ctx.fillRect(0, 0, W, H);
-    drawPetals(motion.matches ? 0 : dt);
+    drawPetals(dt);
     drawBouquet(progress, elapsed);
-    shimmer(motion.matches ? BLOOM_TIME : elapsed);
+    shimmer(elapsed);
     if (fullyOpen && letter.disabled) {
       letter.disabled = false;
       gift.classList.add("ready");
@@ -206,8 +205,8 @@ function createBouquet(screen, onOpen) {
       elapsed += dt;
       draw(dt);
     }
-    // Dengan gerakan dikurangi, buket tetap mekar sekali lalu diam.
-    frameId = motion.matches && fullyOpen ? null : requestAnimationFrame(animate);
+    // Setelah mekar, kanvas tetap menggambar angin, kelopak, dan kilau.
+    frameId = requestAnimationFrame(animate);
   }
 
   // Hanya boleh ada satu frame tertunda, termasuk setelah pindah tab.
@@ -217,7 +216,6 @@ function createBouquet(screen, onOpen) {
     lastTime = null;
     nextFrame = 0;
     if (!active || document.hidden || !atlas.naturalWidth) return;
-    if (motion.matches && fullyOpen) return;
     frameId = requestAnimationFrame(animate);
   }
 
@@ -241,7 +239,6 @@ function createBouquet(screen, onOpen) {
     if (!event.repeat) reset();
   });
   document.addEventListener("visibilitychange", syncPlayback);
-  motion.addEventListener("change", syncPlayback);
   atlas.onload = syncPlayback;
   atlas.src = "bunga.png";
 
