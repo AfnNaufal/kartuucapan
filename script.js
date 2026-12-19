@@ -72,8 +72,7 @@
       }
     }
 
-    if (motion.matches) showFullMessage();
-    else if (CONTENT.message.length) typeNext();
+    if (CONTENT.message.length) typeNext();
   }
 
   function showFullMessage() {
@@ -287,7 +286,6 @@
   $("#again").addEventListener("click", () => changeScreen(false));
   motion.addEventListener("change", () => {
     if (!motion.matches) return;
-    if (typingTimer) showFullMessage();
     confetti.replaceChildren();
     $("#cat-hearts").replaceChildren();
   });
