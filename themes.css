@@ -51,13 +51,6 @@ body[data-theme="matcha"] .letter-sheet {
   background-size: 20px 20px;
   background-position: 10px 10px;
 }
-body[data-theme="matcha"] .env-back { background: #DCE7CE; }
-body[data-theme="matcha"] .env-front {
-  background:
-    linear-gradient(148deg, transparent 49.5%, rgba(74, 68, 59, 0.12) 49.8%, #EBF2E2 50.5%) left / 50% 100% no-repeat,
-    linear-gradient(212deg, transparent 49.5%, rgba(74, 68, 59, 0.12) 49.8%, #EBF2E2 50.5%) right / 50% 100% no-repeat;
-  background-color: #F4F7EE;
-}
 body[data-theme="matcha"] .sticky-note {
   background: #EFE3CE;
   transform: rotate(-1.8deg);
@@ -88,17 +81,38 @@ body[data-theme="lavender"] .letter-sheet {
   background-size: 22px 22px;
   background-position: 0 0;
 }
-body[data-theme="lavender"] .env-back { background: #DFD4F0; }
-body[data-theme="lavender"] .env-front {
-  background:
-    linear-gradient(148deg, transparent 49.5%, rgba(74, 63, 92, 0.12) 49.8%, #EDE5F8 50.5%) left / 50% 100% no-repeat,
-    linear-gradient(212deg, transparent 49.5%, rgba(74, 63, 92, 0.12) 49.8%, #EDE5F8 50.5%) right / 50% 100% no-repeat;
-  background-color: #F5F0FC;
-}
 body[data-theme="lavender"] .sticky-note {
   background: #EDE5F8;
   transform: rotate(1.4deg);
 }
 body[data-theme="lavender"] .tape-mini {
   background: rgba(246, 240, 216, 0.9);
+}
+
+/* Kertas gelap mengikuti pengaturan perangkat. Aksen pastel mengikuti tema. */
+@media (prefers-color-scheme: dark) {
+  body, body[data-theme] {
+    --paper: #30282e;
+    --ink: #fff4ec;
+    --ink-soft: #e2c9c3;
+    --cherry: #ffb3c5;
+    --paper-shadow: rgba(0, 0, 0, 0.28);
+    background-color: #211c21;
+    background-image: radial-gradient(rgba(255, 244, 236, 0.12) 1px, transparent 1px);
+  }
+  .letter-sheet {
+    --margin-line: 38px;
+    background-image:
+      linear-gradient(90deg, transparent var(--margin-line), rgba(230, 165, 181, 0.18) 0 calc(var(--margin-line) + 1.5px), transparent 0),
+      repeating-linear-gradient(transparent 0 30px, rgba(220, 210, 235, 0.12) 30px 31px);
+  }
+  @media (max-width: 440px) {
+    .letter-sheet { --margin-line: 22px; }
+  }
+  .sticky-copy, .margin-tag, .sticky-btn, .sticky-btn:hover, .todo-list input:checked::after {
+    color: #59443f;
+  }
+  .sticky-btn:hover { background: #fffdf9; }
+  .breathe-box, .finale-note { background: rgba(248, 220, 227, 0.09); }
+  .todo-scrap { border-color: var(--ink-soft); }
 }
