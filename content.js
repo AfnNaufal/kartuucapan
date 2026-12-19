@@ -6,7 +6,6 @@ const CONTENT = {
   // Pesan utama (muncul dengan efek mengetik)
   message: [
     "Hallloow Arayaaa! 👋🏻",
-    "Cuma mau mampir sebentar buat nyemangatin kamu hehe.",
     "Semangat belajarnya yaaa, jangan lupa istirahat juga kalo udah capek.",
     "Semangat juga buat sidangnya nanti! Semoga dilancarin semuanya dan dikasih kemudahan pas jawab pertanyaan.",
     "Semoga semua usaha kamu selama ini terbayar dengan hasil yang memuaskan.",
