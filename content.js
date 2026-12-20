@@ -8,7 +8,7 @@ const CONTENT = {
     "Hallloow Arayaaa! 👋🏻",
     "Semangat belajarnya yaaa, jangan lupa istirahat juga kalo udah capek.",
     "Semangat juga buat sidangnya nanti! Semoga dilancarin semuanya dan dikasih kemudahan pas jawab pertanyaan.",
-    "Semoga semua usaha kamu selama ini terbayar dengan hasil yang memuaskan.",
+    "Semoga semua usaha kamu terbayar dengan hasil yang memuaskan.",
     "Good luck"
   ],
 
@@ -47,7 +47,7 @@ const CONTENT = {
   checklist: [
     "Tarik napas duluuu",
     "Minum air putih",
-    "Senyum yang manisss"
+    "Senyum"
   ],
 
   // Muncul setelah semua checklist tercentang
